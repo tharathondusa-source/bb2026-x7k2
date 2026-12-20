@@ -110,6 +110,10 @@ td { padding: 16px 32px; border-bottom: 2px dashed #F6D3DD; color: var(--berry);
 .fragment { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
 .fragment.visible { opacity: 1; transform: none; }
 
+.pgrid { display: flex; gap: 24px; justify-content: center; align-items: flex-start; }
+.polaroid .cap { text-align: center; }
+.polaroid .sub { font-size: 24px; color: var(--soft); text-align: center; line-height: 1.35; margin: 0; }
+
 </style>
 </head>
 <body>
@@ -193,13 +197,27 @@ td { padding: 16px 32px; border-bottom: 2px dashed #F6D3DD; color: var(--berry);
 <section id="newyear" data-transition="push">
 <svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
 <p class="eyebrow">ม.ค. 2569 · แม่สอด</p>
-<h2 class="rise">เปิดปีที่ม่อนหมอกตะวัน</h2>
+<h2 class="rise">เปิดปี 2569 ที่แม่สอด</h2>
 <div class="row" style="flex:1; align-items:center;">
-<div class="col rise d1" style="flex:0.8;">
-<p>เที่ยวสวนดอกไม้ น้ำตกพาเจริญ และตลาดริมเมย โดยมีไกด์พิเศษคือพ่อของบั๊บ ที่พาเที่ยวเองทั้งทริป</p>
-<p class="hand">ไกด์ระดับ VIP ไม่มีค่าใช้จ่าย ♡</p>
+<div class="col rise d1" style="flex:1;">
+<p>นับถอยหลังข้ามปีพร้อมดอกไม้ไฟด้วยกันเป็นครั้งแรก แล้วเย็นวันแรกของปีก็ขึ้นไปรับลมหนาวที่ม่อนหมอกตะวัน</p>
+<p class="hand">ปีใหม่ปีแรก ที่มีกันและกัน ♡</p>
 </div>
-<div class="polaroid tilt-r swing d2"><video data-src="newyear.mp4" poster="newyear_still.jpg" muted loop playsinline preload="none" aria-label="บั๊บกับบุ๊บเซลฟี่ที่ม่อนหมอกตะวัน" style="width:880px; height:495px;"></video><p class="cap">ปีใหม่บนดอย</p></div>
+<div class="polaroid tilt-l swing d2"><video data-src="countdown.mp4" poster="countdown_still.jpg" muted loop playsinline preload="none" aria-label="จุดดอกไม้ไฟคืนเคาท์ดาวน์" style="width:290px; height:516px;"></video><p class="cap">คืนเคาท์ดาวน์ ✨</p></div>
+<div class="polaroid tilt-r swing d3"><video data-src="newyear.mp4" poster="newyear_still.jpg" muted loop playsinline preload="none" aria-label="เซลฟี่ที่ม่อนหมอกตะวัน" style="width:600px; height:338px;"></video><p class="cap">ม่อนหมอกตะวัน</p></div>
+</div>
+
+</section>
+<section id="newyear2" class="pink" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">2 ม.ค. 2569 · แม่สอด</p>
+<h2 class="rise">สวนดอกไม้ ชิงช้า และน้ำตกพาเจริญ</h2>
+<p class="rise d1">พ่อของบั๊บพาเที่ยวเองทั้งวัน <span class="hand" style="font-size:32px;">ไกด์ VIP ไม่มีค่าใช้จ่าย ♡</span></p>
+<div class="pgrid" style="flex:1; align-items:center;">
+<div class="polaroid tilt-l swing d1"><video data-src="flowers.mp4" poster="flowers_still.jpg" muted loop playsinline preload="none" aria-label="เซลฟี่คู่ในสวนดอกไม้" style="width:230px; height:409px;"></video><p class="cap">ทุ่งดอกไม้แดง</p></div>
+<div class="polaroid tilt-r swing d2"><video data-src="flowerwalk.mp4" poster="flowerwalk_still.jpg" muted loop playsinline preload="none" aria-label="บุ๊บเดินในสวนดอกไม้" style="width:230px; height:409px;"></video><p class="cap">นางแบบเดินแบบ</p></div>
+<div class="polaroid tilt-l swing d3"><video data-src="swing.mp4" poster="swing_still.jpg" muted loop playsinline preload="none" aria-label="บุ๊บนั่งชิงช้า มีบอลลูนด้านหลัง" style="width:230px; height:409px;"></video><p class="cap">ชิงช้ากับบอลลูน</p></div>
+<div class="polaroid tilt-r swing d4"><video data-src="waterfall.mp4" poster="waterfall_still.jpg" muted loop playsinline preload="none" aria-label="เซลฟี่คู่หน้าน้ำตก" style="width:230px; height:409px;"></video><p class="cap">น้ำตกพาเจริญ</p></div>
 </div>
 
 </section>
@@ -217,30 +235,40 @@ td { padding: 16px 32px; border-bottom: 2px dashed #F6D3DD; color: var(--berry);
 </div>
 
 </section>
-<section id="incident" data-transition="push">
+<section id="rafting" data-transition="push">
 <svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
-<p class="eyebrow">เม.ย. 2569 · เดือนแห่งการผจญภัย</p>
-<h2 class="rise">ล่องแก่ง และรายงานอุบัติเหตุ</h2>
-<div class="row" style="flex:1;">
-<div class="card pop d1" style="flex:0.85;">
-<span class="tag">ล่องแก่ง แม่สอด</span>
-<p>ล่องแบบชิวๆ จับปลา เล่นน้ำ ปล่อยตัวไปตามน้ำเรื่อยๆ สนุกมาก</p>
+<p class="eyebrow">เม.ย. 2569 · แม่สอด</p>
+<h2 class="rise">ล่องแก่งแบบชิวๆ</h2>
+<div class="row" style="flex:1; align-items:center;">
+<div class="col rise d1" style="flex:1;">
+<p>ใส่เสื้อชูชีพ ลงน้ำ จับปลา เล่นน้ำ แล้วปล่อยตัวไหลไปตามแม่น้ำเรื่อยๆ สนุกมาก</p>
 <p><b>ผลข้างเคียง:</b> ผิวแสบไปตามๆ กัน (สงสารบุ๊บ)</p>
+<p class="hand">ผจญภัยด้วยกัน สนุกกว่าเที่ยวคนเดียวทุกครั้ง ♡</p>
 </div>
-<div class="card pop d2" style="flex:1.15;">
-<span class="tag">Incident Report · 19 เม.ย.</span>
-<table style="box-shadow:none;">
-<tr><td style="width:220px;"><b>เหตุการณ์</b></td><td>ให้อาหารแมว แล้วโดนแมวข่วน</td></tr>
-<tr><td><b>สาเหตุหลัก</b></td><td>ความใจดีเกินร้อย</td></tr>
-<tr><td><b>การแก้ไข</b></td><td>ไปโรงพยาบาลฉีดยา ทั้งที่กลัวเข็มมาก</td></tr>
-<tr><td><b>ผลลัพธ์</b></td><td>รอด แต่ตัวสั่นจนนิ่งไม่ได้</td></tr>
-</table>
+<div class="polaroid tilt-r swing d2"><video data-src="rafting.mp4" poster="rafting_still.jpg" muted loop playsinline preload="none" aria-label="ล่องแก่งในแม่น้ำ" style="width:300px; height:533px;"></video><p class="cap">ลุยน้ำกันเถอะ</p></div>
 </div>
-</div>
-<p class="hand rise d4">บันทึกผู้ตรวจสอบ: กล้าเผชิญหน้ากับเข็ม ได้คะแนนความกล้าเต็ม ♡</p>
 
 </section>
-<section id="teamwork" class="pink" data-transition="push">
+<section id="incident" class="pink" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">19 เม.ย. 2569 · กรุงเทพฯ</p>
+<h2 class="rise">รายงานอุบัติเหตุ: คืนแมวข่วน</h2>
+<div class="row" style="flex:1; align-items:center;">
+<div class="card pop d1" style="flex:1;">
+<span class="tag">Incident Report</span>
+<table style="box-shadow:none;">
+<tr><td style="width:200px;"><b>เหตุการณ์</b></td><td>ให้อาหารแมว แล้วโดนแมวข่วน</td></tr>
+<tr><td><b>สาเหตุหลัก</b></td><td>ความใจดีเกินร้อย</td></tr>
+<tr><td><b>การแก้ไข</b></td><td>ไปโรงพยาบาลตอนตีหนึ่ง ฉีดยาทั้งที่กลัวเข็มมาก</td></tr>
+<tr><td><b>ผลลัพธ์</b></td><td>รอด แต่ตัวสั่นจนนิ่งไม่ได้</td></tr>
+</table>
+<p class="hand" style="font-size:34px;">คะแนนความกล้า: เต็ม ♡</p>
+</div>
+<div class="polaroid tilt-r swing d2"><video data-src="hospital.mp4" poster="hospital_still.jpg" muted loop playsinline preload="none" aria-label="บุ๊บใส่แมสก์ที่โรงพยาบาลตอนดึก" style="width:280px; height:498px;"></video><p class="cap">ตีหนึ่งที่โรงพยาบาล</p></div>
+</div>
+
+</section>
+<section id="teamwork" data-transition="push">
 <svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
 <p class="eyebrow">1 มิ.ย. 2569 · ราชบุรี</p>
 <h2 class="rise">ทดสอบทีมเวิร์กด้วยเรือคายัค</h2>
@@ -250,9 +278,10 @@ td { padding: 16px 32px; border-bottom: 2px dashed #F6D3DD; color: var(--berry);
 <div class="card pop d1"><div class="num">0</div><p class="label">ครั้งที่ทะเลาะกันบนเรือ</p></div>
 <div class="card pop d2"><div class="num">1</div><p class="label">ครั้งพอ เหนื่อยมาก</p></div>
 </div>
-<p class="rise d3">ทริปก่อนบั๊บไปฝึกงาน ได้ลุยไปด้วยกัน แถมได้ดูโชว์น้องแกะกับน้องหมา สนุกมาก</p>
+<p class="rise d3">ทริปก่อนบั๊บไปฝึกงาน ลุยไปด้วยกัน แถมได้ดูโชว์น้องแกะกับน้องหมา สนุกมาก</p>
 </div>
-<div class="polaroid tilt-r swing d3"><video data-src="kayak.mp4" poster="kayak_still.jpg" muted loop playsinline preload="none" aria-label="บุ๊บพายเรือคายัคด้านหน้า" style="width:300px; height:533px;"></video><p class="cap">พายไปด้วยกัน</p></div>
+<div class="polaroid tilt-l swing d3"><video data-src="kayak.mp4" poster="kayak_still.jpg" muted loop playsinline preload="none" aria-label="บุ๊บพายเรือคายัค" style="width:260px; height:462px;"></video><p class="cap">พายไปด้วยกัน</p></div>
+<div class="polaroid tilt-r swing d4"><video data-src="ratchaburi.mp4" poster="ratchaburi_still.jpg" muted loop playsinline preload="none" aria-label="เที่ยวราชบุรีด้วยกัน" style="width:260px; height:462px;"></video><p class="cap">เที่ยวราชบุรี</p></div>
 </div>
 
 </section>
@@ -262,13 +291,24 @@ td { padding: 16px 32px; border-bottom: 2px dashed #F6D3DD; color: var(--berry);
 <h2 class="rise">รายงานโปรเจกต์วันเกิด</h2>
 <table class="rise d1">
 <tr><th>รายการ</th><th>สถานะ</th><th>หมายเหตุ</th></tr>
-<tr><td>ช่อดอกไม้</td><td>มีข้อบกพร่อง</td><td>สั่งมาแล้วเหี่ยวแห้ง</td></tr>
+<tr><td>ช่อกุหลาบชมพู</td><td>ผ่าน</td><td>หวานสมกับเจ้าของวันเกิด</td></tr>
 <tr><td>ลูกโป่ง</td><td>ผ่าน</td><td>รอดครบทุกลูก</td></tr>
 <tr><td>เค้กมีมงกุฎ</td><td>ผ่าน</td><td>สมฐานะผู้ถือหุ้นใหญ่</td></tr>
 <tr><td>สร้อยมู Ravipa</td><td>ถูกขอให้คืน</td><td>เจ้าของวันเกิดบอกว่าเปลืองตัง</td></tr>
 </table>
 <p class="rise d2">ผลประเมิน: บั๊บเต็มใจทำให้เป็นวันที่พิเศษที่สุด และบุ๊บชอบที่ถูกจัดให้</p>
-<p class="hand rise d3">บทเรียน: ปีใหม่นี้ดอกไม้ต้องสด ฝ่ายจัดซื้อรับทราบแล้ว ♡</p>
+<p class="hand rise d3">ปีใหม่นี้ ฝ่ายจัดซื้อเลือกดอกไม้ที่ไม่มีวันเหี่ยว ♡</p>
+
+</section>
+<section id="birthday2" class="pink" data-transition="fade">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">2 ก.ย. 2569 · ภาพบรรยากาศ</p>
+<h2 class="rise">คืนวันเกิดของเจ้าหญิง</h2>
+<div class="pgrid" style="flex:1; align-items:center;">
+<div class="polaroid tilt-l swing d1"><img src="bday_crown.jpg" alt="บุ๊บใส่มงกุฎหน้าลูกโป่ง Happy Birthday" style="width:300px; height:400px;"><p class="cap">เจ้าหญิงประจำคืน 👑</p></div>
+<div class="polaroid tilt-r swing d2"><img src="bday_kiss.jpg" alt="บั๊บหอมแก้มบุ๊บ ถือเค้กวันเกิด" style="width:560px; height:420px;"><p class="cap">ช็อตที่อบอุ่นที่สุดของคืนนั้น</p></div>
+<div class="polaroid tilt-l swing d3"><img src="bday_table.jpg" alt="เค้กมงกุฎ ช่อกุหลาบ และสร้อย" style="width:300px; height:400px;"><p class="cap">เค้ก กุหลาบ และสร้อย</p></div>
+</div>
 
 </section>
 <section id="bangpu" class="pink" data-transition="fade">
@@ -309,9 +349,49 @@ td { padding: 16px 32px; border-bottom: 2px dashed #F6D3DD; color: var(--berry);
 </div>
 
 </section>
+<section id="sleep1" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">07 · แคตตาล็อกท่านอนประจำปี (1/2)</p>
+<h2 class="rise">ท่านอนของบุ๊บ ที่บั๊บแอบเก็บไว้</h2>
+<div class="pgrid" style="flex:1; align-items:center;">
+<div class="polaroid tilt-l swing d1"><img src="sleep_brown.jpg" alt="ท่าเบอร์ริโต้ช็อกโกแลต" style="width:270px; height:360px;"><p class="cap">ท่าเบอร์ริโต้ช็อกโกแลต</p><p class="sub" style="width:270px;">ห่อตัวจนเหลือแต่หน้า แถมยิ้มทั้งที่หลับ</p></div>
+<div class="polaroid tilt-r swing d2"><img src="sleep_corner.jpg" alt="ท่ายึดขอบเตียง" style="width:270px; height:360px;"><p class="cap">ท่ายึดขอบเตียง</p><p class="sub" style="width:270px;">กอดผ้าห่มแน่น ไม่แบ่งใคร</p></div>
+<div class="polaroid tilt-l swing d3"><img src="sleep_arms.jpg" alt="ท่าแชมป์โลก" style="width:270px; height:360px;"><p class="cap">ท่าแชมป์โลก</p><p class="sub" style="width:270px;">ชูแขนเหมือนเพิ่งชนะการนอน</p></div>
+<div class="polaroid tilt-r swing d4"><img src="sleep_phone.jpg" alt="ท่าหลับคามือถือ" style="width:270px; height:360px;"><p class="cap">ท่าหลับคามือถือ</p><p class="sub" style="width:270px;">บอกว่าแค่พักสายตาแป๊บเดียว</p></div>
+<div class="polaroid tilt-l swing d5"><img src="sleep_glasses.jpg" alt="ท่าซุปตาร์หลับ" style="width:270px; height:360px;"><p class="cap">ท่าซุปตาร์หลับ</p><p class="sub" style="width:270px;">แว่นกันแดดไม่ถอด ดาราต้องดูดีตลอด</p></div>
+</div>
+<p class="hand rise d5" style="font-size:32px; text-align:center;">คะแนนความน่ารักทุกท่า: 100/100 ♡</p>
+
+</section>
+<section id="sleep2" class="pink" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">07 · แคตตาล็อกท่านอนประจำปี (2/2)</p>
+<h2 class="rise">ท่านอนของบุ๊บ ที่บั๊บแอบเก็บไว้</h2>
+<div class="pgrid" style="flex:1; align-items:center;">
+<div class="polaroid tilt-l swing d1"><img src="sleep_pooh.jpg" alt="ท่าโดนพูห์กอด" style="width:290px; height:387px;"><p class="cap">ท่าโดนพูห์กอด</p><p class="sub" style="width:290px;">พันผ้าห่มจนพูห์ต้องกอดไว้</p></div>
+<div class="polaroid tilt-r swing d2"><img src="sleep_pooh2.jpg" alt="ท่าซ่อนหน้าโชว์ขา" style="width:290px; height:387px;"><p class="cap">ท่าซ่อนหน้าโชว์ขา</p><p class="sub" style="width:290px;">หน้าหายไป เหลือแต่ขาตากแอร์</p></div>
+<div class="polaroid tilt-l swing d3"><img src="sleep_blur.jpg" alt="ท่ามุดผ้าห่ม" style="width:290px; height:387px;"><p class="cap">ท่ามุดผ้าห่ม</p><p class="sub" style="width:290px;">ภาพเบลอเพราะช่างภาพขำจนมือสั่น</p></div>
+<div class="polaroid tilt-r swing d4"><img src="sofa.jpg" alt="ท่าเจ้าแม่โซฟา" style="width:290px; height:387px;"><p class="cap">ท่าเจ้าแม่โซฟา</p><p class="sub" style="width:290px;">เอนสบายจนบั๊บต้องรีบถ่ายเก็บไว้</p></div>
+</div>
+<p class="hand rise d5" style="font-size:32px; text-align:center;">คะแนนความน่ารักทุกท่า: 100/100 ♡</p>
+
+</section>
+<section id="album" data-transition="fade">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">08 · อัลบั้มระหว่างทาง</p>
+<h2 class="rise">วันธรรมดาที่ไม่ธรรมดา</h2>
+<div class="pgrid" style="flex:1; align-items:center;">
+<div class="polaroid tilt-l swing d1"><img src="moto.jpg" alt="เซลฟี่ซ้อนมอไซค์ใส่หมวกกันน็อก" style="width:280px; height:373px;"><p class="cap">ซ้อนมอไซค์ ครั้งที่ ∞</p></div>
+<div class="polaroid tilt-r swing d2"><img src="mall.jpg" alt="เซลฟี่คู่ในห้าง" style="width:280px; height:373px;"><p class="cap">เดินห้างทำหน้ามุ่ย</p></div>
+<div class="polaroid tilt-l swing d3"><img src="yummy.jpg" alt="เซลฟี่คู่ถือถุงของกินและเครื่องดื่ม" style="width:440px; height:330px;"><p class="cap">หิ้วของกินกลับบ้าน</p></div>
+<div class="polaroid tilt-r swing d4"><img src="cafe.jpg" alt="บุ๊บชุดขาวในคาเฟ่" style="width:280px; height:373px;"><p class="cap">นางแบบประจำบริษัท</p></div>
+</div>
+<p class="hand rise d5" style="font-size:32px; text-align:center;">ไปไหนก็สนุก ถ้าได้ไปด้วยกัน ♡</p>
+
+</section>
 <section id="song" class="rose" data-transition="fade" style="justify-content:center;">
 <svg class="hrt float d1" style="left:1640px; top:90px; width:120px; height:120px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1770px; top:260px; width:60px; height:60px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:90px; top:880px; width:70px; height:70px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
-<p class="eyebrow">07 · เพลงประจำบริษัท</p>
+<p class="eyebrow">09 · เพลงประจำบริษัท</p>
 <h1 class="pop d1" style="font-size:110px;">Rain Zone</h1>
 <p class="rise d2" style="font-size:40px;">Miyarap feat. Z9</p>
 <p class="rise d3" style="font-size:36px; width:1300px;">ช่วงจีบกันแรกๆ บุ๊บมาหาบั๊บตอนฝนตกหนัก เลยบอกที่บ้านว่านอนบ้านเพื่อน แล้วไม่กลับ</p>
@@ -320,7 +400,7 @@ td { padding: 16px 32px; border-bottom: 2px dashed #F6D3DD; color: var(--berry);
 </section>
 <section id="roadmap" class="pink" data-transition="fade">
 <svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
-<p class="eyebrow">08 · แผนธุรกิจปี 2027</p>
+<p class="eyebrow">10 · แผนธุรกิจปี 2027</p>
 <h2 class="rise">ขยายความรักสู่ประเทศจีน</h2>
 <div class="row" style="flex:1;">
 <div class="card pop d1"><span class="tag">เฟส 1</span><h3>เที่ยวจีนด้วยกัน</h3><p>ทริปฉลองหลังบั๊บเรียนจบ</p></div>
