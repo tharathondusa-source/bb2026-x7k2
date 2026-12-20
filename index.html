@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>บั๊บ & บุ๊บ รายงานประจำปี 2026</title>
+<meta name="claude:search" content="สไลด์รายงานประจำปีแบบเปิดแล้วเล่นเต็มจอทันที แตะหรือปัดเพื่อเปลี่ยนหน้า มีคลิปและหัวใจลอย โทนชมพูหวาน เหมือนพรีเซนเทชันหรือสไลด์โชว์ความรักของคู่รัก">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@600;700&family=Mitr:wght@300;400&display=swap">
+<style>
+html,body{margin:0;height:100%;background:#2B1320;overflow:hidden;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+#view{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#stage{position:relative;width:1920px;height:1080px;flex:none;transform-origin:center;overflow:hidden;border-radius:12px}
+#stage *{margin:0}
+#stage>section{position:absolute!important;inset:0;width:1920px;height:1080px;box-sizing:border-box;isolation:isolate}
+#stage>section:not(.on){display:none!important}
+#stage>section.in-fade{animation:inFade .6s ease both}
+#stage>section.in-push{animation:inPush .55s cubic-bezier(.2,.8,.3,1) both}
+#stage>section.in-back{animation:inBack .55s cubic-bezier(.2,.8,.3,1) both}
+@keyframes inFade{from{opacity:0}}
+@keyframes inPush{from{opacity:0;transform:translateX(160px)}}
+@keyframes inBack{from{opacity:0;transform:translateX(-160px)}}
+.polaroid video{border-radius:18px;object-fit:cover;display:block;background:#eee}
+#bar{position:fixed;left:0;right:0;bottom:calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:6px;pointer-events:none}
+#bar i{width:7px;height:7px;border-radius:50%;background:#ffffff55;transition:all .3s}
+#bar i.on{background:#FFB3C6;width:20px;border-radius:4px}
+#hint{pointer-events:none;position:fixed;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;background:#2B1320ee;color:#FFE1E9;font:400 20px/1.5 Mitr,Tahoma,sans-serif;text-align:center;padding:30px}
+#hint b{font:700 26px Mali,cursive;color:#FFB3C6}
+#hint button{margin-top:8px;font:inherit;background:#E64F7D;color:#fff;border:0;border-radius:999px;padding:10px 22px}
+#hint.show{display:flex;animation:hintOut 5s ease forwards}
+@keyframes hintOut{0%,80%{opacity:1}100%{opacity:0;visibility:hidden}}
+body.rot #bar{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+:root {
+  --bg: #FFF4F6;
+  --pink: #FFE1E9;
+  --rose: #E64F7D;
+  --deep: #C2335F;
+  --berry: #5A1F3A;
+  --soft: #7A4A5E;
+  --petal: #FFB3C6;
+}
+section {
+  padding: 128px;
+  background: radial-gradient(circle at 85% 10%, #FFE1E9 0, #FFF4F6 45%);
+  color: var(--berry);
+  font-family: 'Mitr', Tahoma, sans-serif;
+  font-weight: 300;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+section.pink { background: radial-gradient(circle at 10% 90%, #FFD0DD 0, #FFE1E9 50%); }
+section.dark { background: radial-gradient(circle at 80% 20%, #7A2C50 0, #5A1F3A 55%); color: #FFF4F6; }
+section.rose { background: radial-gradient(circle at 20% 20%, #E04A78 0, #C2335F 60%); color: #FFF4F6; }
+h1, h2, h3 { font-family: 'Mali', 'Trebuchet MS', cursive; margin: 0; line-height: 1.3; font-weight: 700; }
+h1 { font-size: 120px; }
+h2 { font-size: 72px; color: var(--berry); }
+section.dark h2, section.rose h2, section.dark h1, section.rose h1 { color: #FFF4F6; }
+h3 { font-size: 44px; color: var(--deep); }
+section.dark h3 { color: var(--petal); }
+p { margin: 0; font-size: 32px; line-height: 1.55; color: var(--soft); }
+section.dark p { color: #F3D9E3; }
+section.rose p { color: #FFF4F6; }
+.eyebrow { font-family: 'Mitr', Tahoma, sans-serif; font-size: 28px; font-weight: 400; color: var(--deep); letter-spacing: 1px; }
+section.dark .eyebrow, section.rose .eyebrow { color: var(--petal); }
+section.rose .eyebrow { color: #FFE1E9; }
+.hand { font-family: 'Mali', 'Trebuchet MS', cursive; font-size: 40px; font-weight: 600; color: var(--deep); line-height: 1.5; }
+section.dark .hand { color: var(--petal); }
+section.rose .hand { color: #FFE1E9; }
+.row { display: flex; gap: 40px; }
+.col { display: flex; flex-direction: column; gap: 24px; }
+.card { background: #FFFFFF; border-radius: 40px; padding: 36px 40px; display: flex; flex-direction: column; gap: 10px; flex: 1; box-shadow: 0 12px 32px rgba(230,79,125,0.14); }
+section.dark .card { background: #6E2A4A; box-shadow: none; }
+.card .num { font-family: 'Mali', 'Trebuchet MS', cursive; font-size: 96px; font-weight: 700; color: var(--rose); line-height: 1.15; }
+section.dark .card .num { color: var(--petal); }
+.card .label { font-size: 28px; color: var(--soft); line-height: 1.45; }
+section.dark .card .label { color: #F3D9E3; }
+.card h3 { font-size: 40px; }
+.tag { font-family: 'Mitr', Tahoma, sans-serif; align-self: flex-start; background: var(--pink); color: var(--deep); font-size: 24px; font-weight: 400; padding: 6px 24px; border-radius: 999px; }
+section.dark .tag { background: var(--petal); color: var(--berry); }
+.polaroid { background: #FFFFFF; padding: 16px 16px 20px; border-radius: 28px; box-shadow: 0 18px 40px rgba(90,31,58,0.18); display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.polaroid img { border-radius: 18px; object-fit: cover; display: block; }
+.polaroid .cap { font-family: 'Mali', 'Trebuchet MS', cursive; font-size: 26px; font-weight: 600; color: var(--deep); line-height: 1.3; }
+.tilt-l { transform: rotate(-3deg); }
+.tilt-r { transform: rotate(3deg); }
+.hrt { position: absolute; }
+.footer { position: absolute; left: 128px; bottom: 64px; width: 1664px; font-size: 24px; color: #B07A90; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 28px; background: #FFFFFF; border-radius: 32px; }
+th { font-family: 'Mali', 'Trebuchet MS', cursive; text-align: left; font-size: 28px; font-weight: 700; color: var(--deep); padding: 18px 32px; border-bottom: 3px dashed var(--petal); }
+td { padding: 16px 32px; border-bottom: 2px dashed #F6D3DD; color: var(--berry); line-height: 1.4; }
+.tl { display: flex; }
+.tl .stop { flex: 1; display: flex; flex-direction: column; gap: 10px; padding-top: 24px; border-top: 6px dotted var(--rose); }
+.tl .m { font-family: 'Mali', 'Trebuchet MS', cursive; font-size: 32px; font-weight: 700; color: var(--deep); }
+.tl .t { font-size: 26px; color: var(--berry); line-height: 1.45; padding-right: 24px; }
+.rise { animation: rise 0.7s cubic-bezier(.2,.8,.3,1) both; }
+.pop { animation: pop 0.6s cubic-bezier(.3,1.5,.5,1) both; }
+.float { animation: floatIn 1.4s ease-out both; }
+.swing { animation: swing 0.9s cubic-bezier(.3,1.4,.5,1) both; }
+.d1 { animation-delay: 0.15s; }
+.d2 { animation-delay: 0.3s; }
+.d3 { animation-delay: 0.45s; }
+.d4 { animation-delay: 0.6s; }
+.d5 { animation-delay: 0.75s; }
+@keyframes rise { from { opacity: 0; transform: translateY(36px); } }
+@keyframes pop { from { opacity: 0; transform: scale(0.7); } }
+@keyframes floatIn { from { opacity: 0; transform: translateY(80px) scale(0.5); } }
+@keyframes swing { from { opacity: 0; transform: rotate(-14deg) scale(0.8); } }
+.fragment { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fragment.visible { opacity: 1; transform: none; }
+
+</style>
+</head>
+<body>
+<div id="view"><div id="stage">
+<section id="cover" class="dark" data-transition="fade" style="justify-content:center;">
+<svg class="hrt float d1" style="left:1640px; top:90px; width:120px; height:120px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1770px; top:260px; width:60px; height:60px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:90px; top:880px; width:70px; height:70px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow rise">ANNUAL LOVE REPORT 2026</p>
+<h1 class="pop d1">รายงานประจำปีแห่งความรัก</h1>
+<p class="hand rise d2" style="font-size:56px;">บริษัท บั๊บ &amp; บุ๊บ จำกัด (มหาชน)</p>
+<p class="rise d3">จัดทำด้วยความรักโดย ฝ่ายวิศวกรรมอุตสาหการ (บั๊บ) · เสนอต่อ ผู้ถือหุ้นใหญ่คนเดียว (บุ๊บ)</p>
+<p class="footer" style="color:#D9A9BC;">เอกสารลับเฉพาะคนพิเศษ · ห้ามเผยแพร่ต่อ</p>
+
+</section>
+<section id="profile" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">01 · ข้อมูลบริษัท</p>
+<h2 class="rise">บั๊บ &amp; บุ๊บ จำกัด (มหาชน)</h2>
+<div class="row" style="flex:1; align-items:center;">
+<div class="col rise d1" style="flex:1.2;">
+<table>
+<tr><th>หัวข้อ</th><th>รายละเอียด</th></tr>
+<tr><td>วันก่อตั้ง</td><td>26 มิถุนายน 2568</td></tr>
+<tr><td>ผู้ก่อตั้งร่วม</td><td>บั๊บ (ธราธร) และ บุ๊บ (บุษยรัตน์ · อุ๊งอิ๊ง)</td></tr>
+<tr><td>สำนักงานใหญ่</td><td>บางมด กรุงเทพฯ</td></tr>
+<tr><td>สาขาต่างจังหวัด</td><td>แม่สอด จ.ตาก</td></tr>
+<tr><td>พาหนะหลัก</td><td>มอเตอร์ไซค์ 1 คัน ซ้อนสองตลอดปี</td></tr>
+</table>
+</div>
+<div class="card pop d3" style="flex:0.8;">
+<span class="tag">วิสัยทัศน์</span>
+<p class="hand" style="font-size:48px;">อยู่ด้วยกันให้อิ่ม ให้สนุก และให้นานที่สุด</p>
+</div>
+</div>
+
+</section>
+<section id="kpi" class="pink" data-transition="fade">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">02 · ผลการดำเนินงาน</p>
+<h2 class="rise">ตัวเลขแห่งความรักประจำปี</h2>
+<div class="row">
+<div class="card pop d1"><div class="num">554</div><p class="label">วันที่อยู่ด้วยกัน<br>(นับถึง 1 ม.ค. 2570)</p></div>
+<div class="card pop d2"><div class="num">4</div><p class="label">รอบที่กลับแม่สอดด้วยกัน</p></div>
+<div class="card pop d3"><div class="num">5</div><p class="label">ทริปเที่ยว: แม่สอด บางแสน ล่องแก่ง ราชบุรี บางปู</p></div>
+</div>
+<div class="row">
+<div class="card pop d4"><div class="num">~180</div><p class="label">มื้อที่บุ๊บทำกับข้าวให้กิน<br>(3–4 มื้อ/สัปดาห์ แล้วแต่ฟีล)</p></div>
+<div class="card pop d5"><div class="num">∞</div><p class="label">ครั้งที่ซ้อนมอไซค์ไปด้วยกัน<br>(นับไม่ถ้วนจริงๆ)</p></div>
+</div>
+
+</section>
+<section id="food" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">03 · ฝ่ายโภชนาการ</p>
+<h2 class="rise">ซัพพลายเชนความอิ่มของบริษัท</h2>
+<div class="row" style="flex:1;">
+<div class="card pop d1"><span class="tag">ร้านประจำ</span><h3>Eat Am Are</h3><p>เพราะบุ๊บกลัวบั๊บโปรตีนไม่ถึง ฝ่ายดูแลสุขภาพทำงานเข้มแข็งมาก</p></div>
+<div class="card pop d2"><span class="tag">ของโปรดผู้ถือหุ้น</span><h3>หมูกระทะ</h3><p>เมนูที่บุ๊บชอบที่สุด ไม่ว่าโปรตีนจะถึงหรือไม่ถึง</p></div>
+<div class="card pop d3"><span class="tag">ค้นพบใหม่</span><h3>โตเกียวยักษ์</h3><p>บุ๊บพาไปกินวันที่ไปสอบ บั๊บเพิ่งเคยกินครั้งแรก ผลลัพธ์: อ้วนทั้งคู่</p></div>
+</div>
+<p class="hand rise d4">+ กับข้าวฝีมือบุ๊บ ที่อร่อยกว่าทุกร้าน ♡</p>
+
+</section>
+<section id="timeline" class="pink" data-transition="fade">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">04 · ไฮไลต์ประจำปี</p>
+<h2 class="rise">ไทม์ไลน์ความรักปี 2026</h2>
+<div class="tl rise d1">
+<div class="stop"><span class="m">ม.ค.</span><span class="t">ปีใหม่ที่ม่อนหมอกตะวัน</span></div>
+<div class="stop"><span class="m">มี.ค.</span><span class="t">ทะเลครั้งแรกด้วยกัน บางแสน</span></div>
+<div class="stop"><span class="m">เม.ย.</span><span class="t">ล่องแก่งที่แม่สอด</span></div>
+<div class="stop"><span class="m">19 เม.ย.</span><span class="t">เหตุการณ์แมวข่วน</span></div>
+</div>
+<div class="tl rise d3">
+<div class="stop"><span class="m">28 พ.ค.</span><span class="t">วันไปสอบ + โตเกียวยักษ์</span></div>
+<div class="stop"><span class="m">1 มิ.ย.</span><span class="t">ราชบุรี พายคายัค</span></div>
+<div class="stop"><span class="m">2 ก.ย.</span><span class="t">วันเกิดบุ๊บ</span></div>
+<div class="stop"><span class="m">27 พ.ย.</span><span class="t">บางปู นกนางนวล</span></div>
+</div>
+
+</section>
+<section id="newyear" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">ม.ค. 2569 · แม่สอด</p>
+<h2 class="rise">เปิดปีที่ม่อนหมอกตะวัน</h2>
+<div class="row" style="flex:1; align-items:center;">
+<div class="col rise d1" style="flex:0.8;">
+<p>เที่ยวสวนดอกไม้ น้ำตกพาเจริญ และตลาดริมเมย โดยมีไกด์พิเศษคือพ่อของบั๊บ ที่พาเที่ยวเองทั้งทริป</p>
+<p class="hand">ไกด์ระดับ VIP ไม่มีค่าใช้จ่าย ♡</p>
+</div>
+<div class="polaroid tilt-r swing d2"><video data-src="newyear.mp4" poster="newyear_still.jpg" muted loop playsinline preload="none" aria-label="บั๊บกับบุ๊บเซลฟี่ที่ม่อนหมอกตะวัน" style="width:880px; height:495px;"></video><p class="cap">ปีใหม่บนดอย</p></div>
+</div>
+
+</section>
+<section id="bangsaen" class="pink" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">มี.ค. 2569 · บางแสน</p>
+<h2 class="rise">ทะเลครั้งแรกของเรา</h2>
+<div class="row" style="flex:1; align-items:center;">
+<div class="col rise d1" style="flex:1;">
+<p>นั่งริมทะเล จิบเบียร์ ชิวยาวๆ แล้วก็ซ้อนรถ ATV ลุยทางฝุ่นกันอีกรอบ บุ๊บเอนจอยสุดๆ</p>
+<p class="hand">โปรเจกต์ที่ผ่านทุกตัวชี้วัด ♡</p>
+</div>
+<div class="polaroid tilt-l swing d2"><video data-src="bangsaen.mp4" poster="bangsaen_still.jpg" muted loop playsinline preload="none" aria-label="บุ๊บหัวเราะริมทะเลบางแสนตอนกลางคืน" style="width:300px; height:533px;"></video><p class="cap">ริมทะเลยามค่ำ</p></div>
+<div class="polaroid tilt-r swing d3"><video data-src="atv.mp4" poster="atv_still.jpg" muted loop playsinline preload="none" aria-label="ซ้อนรถ ATV ด้วยกัน" style="width:300px; height:533px;"></video><p class="cap">ซิ่ง ATV</p></div>
+</div>
+
+</section>
+<section id="incident" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">เม.ย. 2569 · เดือนแห่งการผจญภัย</p>
+<h2 class="rise">ล่องแก่ง และรายงานอุบัติเหตุ</h2>
+<div class="row" style="flex:1;">
+<div class="card pop d1" style="flex:0.85;">
+<span class="tag">ล่องแก่ง แม่สอด</span>
+<p>ล่องแบบชิวๆ จับปลา เล่นน้ำ ปล่อยตัวไปตามน้ำเรื่อยๆ สนุกมาก</p>
+<p><b>ผลข้างเคียง:</b> ผิวแสบไปตามๆ กัน (สงสารบุ๊บ)</p>
+</div>
+<div class="card pop d2" style="flex:1.15;">
+<span class="tag">Incident Report · 19 เม.ย.</span>
+<table style="box-shadow:none;">
+<tr><td style="width:220px;"><b>เหตุการณ์</b></td><td>ให้อาหารแมว แล้วโดนแมวข่วน</td></tr>
+<tr><td><b>สาเหตุหลัก</b></td><td>ความใจดีเกินร้อย</td></tr>
+<tr><td><b>การแก้ไข</b></td><td>ไปโรงพยาบาลฉีดยา ทั้งที่กลัวเข็มมาก</td></tr>
+<tr><td><b>ผลลัพธ์</b></td><td>รอด แต่ตัวสั่นจนนิ่งไม่ได้</td></tr>
+</table>
+</div>
+</div>
+<p class="hand rise d4">บันทึกผู้ตรวจสอบ: กล้าเผชิญหน้ากับเข็ม ได้คะแนนความกล้าเต็ม ♡</p>
+
+</section>
+<section id="teamwork" class="pink" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">1 มิ.ย. 2569 · ราชบุรี</p>
+<h2 class="rise">ทดสอบทีมเวิร์กด้วยเรือคายัค</h2>
+<div class="row" style="flex:1; align-items:center;">
+<div class="col" style="flex:1;">
+<div class="row">
+<div class="card pop d1"><div class="num">0</div><p class="label">ครั้งที่ทะเลาะกันบนเรือ</p></div>
+<div class="card pop d2"><div class="num">1</div><p class="label">ครั้งพอ เหนื่อยมาก</p></div>
+</div>
+<p class="rise d3">ทริปก่อนบั๊บไปฝึกงาน ได้ลุยไปด้วยกัน แถมได้ดูโชว์น้องแกะกับน้องหมา สนุกมาก</p>
+</div>
+<div class="polaroid tilt-r swing d3"><video data-src="kayak.mp4" poster="kayak_still.jpg" muted loop playsinline preload="none" aria-label="บุ๊บพายเรือคายัคด้านหน้า" style="width:300px; height:533px;"></video><p class="cap">พายไปด้วยกัน</p></div>
+</div>
+
+</section>
+<section id="birthday" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">2 ก.ย. 2569 · วันเกิดบุ๊บ</p>
+<h2 class="rise">รายงานโปรเจกต์วันเกิด</h2>
+<table class="rise d1">
+<tr><th>รายการ</th><th>สถานะ</th><th>หมายเหตุ</th></tr>
+<tr><td>ช่อดอกไม้</td><td>มีข้อบกพร่อง</td><td>สั่งมาแล้วเหี่ยวแห้ง</td></tr>
+<tr><td>ลูกโป่ง</td><td>ผ่าน</td><td>รอดครบทุกลูก</td></tr>
+<tr><td>เค้กมีมงกุฎ</td><td>ผ่าน</td><td>สมฐานะผู้ถือหุ้นใหญ่</td></tr>
+<tr><td>สร้อยมู Ravipa</td><td>ถูกขอให้คืน</td><td>เจ้าของวันเกิดบอกว่าเปลืองตัง</td></tr>
+</table>
+<p class="rise d2">ผลประเมิน: บั๊บเต็มใจทำให้เป็นวันที่พิเศษที่สุด และบุ๊บชอบที่ถูกจัดให้</p>
+<p class="hand rise d3">บทเรียน: ปีใหม่นี้ดอกไม้ต้องสด ฝ่ายจัดซื้อรับทราบแล้ว ♡</p>
+
+</section>
+<section id="bangpu" class="pink" data-transition="fade">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">27 พ.ย. 2569 · บางปู สมุทรปราการ</p>
+<h2 class="rise">ลองอะไรใหม่ๆ กับนกนางนวล</h2>
+<div class="row" style="flex:1; align-items:center;">
+<div class="col rise d1" style="flex:1;">
+<p>ให้อาหารนกนางนวลฝูงใหญ่ตอนพระอาทิตย์ตก โยนแล้วนกบินมาคาบกลางอากาศได้จริง ปิดท้ายด้วยเครปกล้วยบางปูที่อร่อยมาก</p>
+<p class="hand">ทริปล่าสุดของปี ยังสนุกเหมือนทริปแรก ♡</p>
+</div>
+<div class="polaroid tilt-l swing d2"><video data-src="bangpu.mp4" poster="bangpu_still.jpg" muted loop playsinline preload="none" aria-label="นกนางนวลบินเหนือทะเลบางปูตอนพระอาทิตย์ตก" style="width:300px; height:533px;"></video><p class="cap">นกนางนวลยามเย็น</p></div>
+</div>
+
+</section>
+<section id="partner" class="dark" data-transition="fade">
+<svg class="hrt float d1" style="left:1640px; top:90px; width:120px; height:120px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1770px; top:260px; width:60px; height:60px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:90px; top:880px; width:70px; height:70px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">05 · ผลประกอบการพาร์ทเนอร์</p>
+<h2 class="rise">Unging Nails ร้านดังใน มจธ.</h2>
+<div class="row">
+<div class="card pop d1"><div class="num">10+</div><p class="label">ลูกค้าทักแชทเข้ามาทุกวัน ตอบจนมือหงิก</p></div>
+<div class="card pop d2"><div class="num">7 วัน+</div><p class="label">ต้องจองคิวล่วงหน้า เพราะคิวเต็มไวมาก</p></div>
+<div class="card pop d3"><div class="num">TikTok</div><p class="label">ช่องทางหลักที่ลูกค้าเข้ามา คู่กับ IG</p></div>
+</div>
+<p class="rise d4" style="font-size:36px;">กล้าลาออกจากงานประจำมาทำร้านของตัวเอง จนเด็กในมอพูดกันว่าเป็นร้านดัง</p>
+<p class="hand rise d5">บุ๊บเก่งมาก และบั๊บภูมิใจมาก ♡</p>
+
+</section>
+<section id="culture" data-transition="push">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">06 · วัฒนธรรมองค์กร</p>
+<h2 class="rise">สิ่งเล็กๆ ที่ทำให้รัก</h2>
+<div class="row" style="flex:1;">
+<div class="card pop d1"><p class="hand">“ปะปี๊”</p><p>ชื่อที่บุ๊บเรียกบั๊บ และบั๊บชอบมาก</p></div>
+<div class="card pop d2"><p class="hand">“อือหือ”</p><p>เสียงประจำเวลาบุ๊บได้กินของอร่อย ทั้งกินเองและทำกินเอง</p></div>
+<div class="card pop d3"><p class="hand">ตุ๊กตาพูดได้</p><p>บุ๊บสวมบทเป็นตุ๊กตาคุยกับบั๊บ บางทีบั๊บก็เล่นบทด้วย</p></div>
+<div class="card pop d4"><p class="hand">แลกเปลี่ยนก๊าซ</p><p>กิจกรรมภายในที่ทั้งสองฝ่ายมีส่วนร่วม ขอไม่เปิดเผยตัวเลข</p></div>
+</div>
+
+</section>
+<section id="song" class="rose" data-transition="fade" style="justify-content:center;">
+<svg class="hrt float d1" style="left:1640px; top:90px; width:120px; height:120px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1770px; top:260px; width:60px; height:60px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:90px; top:880px; width:70px; height:70px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">07 · เพลงประจำบริษัท</p>
+<h1 class="pop d1" style="font-size:110px;">Rain Zone</h1>
+<p class="rise d2" style="font-size:40px;">Miyarap feat. Z9</p>
+<p class="rise d3" style="font-size:36px; width:1300px;">ช่วงจีบกันแรกๆ บุ๊บมาหาบั๊บตอนฝนตกหนัก เลยบอกที่บ้านว่านอนบ้านเพื่อน แล้วไม่กลับ</p>
+<p class="hand rise d4" style="font-size:48px;">ฝนคืนนั้นคือจุดเริ่มต้นของเรา ♡</p>
+
+</section>
+<section id="roadmap" class="pink" data-transition="fade">
+<svg class="hrt float d1" style="left:1660px; top:80px; width:110px; height:110px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1790px; top:230px; width:54px; height:54px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:70px; top:900px; width:60px; height:60px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow">08 · แผนธุรกิจปี 2027</p>
+<h2 class="rise">ขยายความรักสู่ประเทศจีน</h2>
+<div class="row" style="flex:1;">
+<div class="card pop d1"><span class="tag">เฟส 1</span><h3>เที่ยวจีนด้วยกัน</h3><p>ทริปฉลองหลังบั๊บเรียนจบ</p></div>
+<div class="card pop d2"><span class="tag">เฟส 2</span><h3>ไปอยู่จีนด้วยกัน</h3><p>ช่วงที่บั๊บเรียนต่อที่นั่น จะย้ายไปอยู่ด้วย หรือบินไปๆ มาๆ หากัน ก็วางแผนด้วยกัน</p></div>
+<div class="card pop d3"><span class="tag">ตลอดปี</span><h3>ดำเนินงานต่อ</h3><p>กินข้าวด้วยกัน ซ้อนมอไซค์ เที่ยวที่ใหม่ๆ และดูแลกันให้ดีขึ้นทุกปี</p></div>
+</div>
+
+</section>
+<section id="closing" class="dark" data-transition="fade" style="justify-content:center; align-items:center; text-align:center; padding-top:340px;">
+<svg class="hrt float d1" style="left:1640px; top:90px; width:120px; height:120px; rotate:12deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d3" style="left:1770px; top:260px; width:60px; height:60px; rotate:-10deg;" viewBox="0 0 24 24"><path fill="#FFB3C6" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg><svg class="hrt float d4" style="left:90px; top:880px; width:70px; height:70px; rotate:-14deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<svg class="hrt float d1" style="left:860px; top:110px; width:200px; height:200px; rotate:0deg;" viewBox="0 0 24 24"><path fill="#E64F7D" d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2.1 4.5 5.8 4.1c2.4-.3 4.2 1.1 6.2 3.2 2-2.1 3.8-3.5 6.2-3.2 3.7.4 5.5 4.3 3.8 7.7C19.5 16.4 12 21 12 21z"/></svg>
+<p class="eyebrow rise d2">สารจากผู้ก่อตั้ง</p>
+<h2 class="rise d3">ขอบคุณผู้ถือหุ้นใหญ่คนเดียวของบริษัท</h2>
+<p class="fragment" style="font-size:36px; width:1400px;">[ข้อความจากบั๊บถึงบุ๊บ: เขียนเองสัก 2–3 ประโยค]</p>
+<p class="hand fragment" style="font-size:60px;">สวัสดีปีใหม่ 2027 นะบุ๊บ · รักนะ ♡ ปะปี๊บั๊บ</p>
+
+</section>
+</div></div>
+<div id="bar"></div>
+<div id="hint"><b>หมุนมือถือเป็นแนวนอนนะ ♡</b><span>แตะเพื่อไปหน้าถัดไป<br>แตะขอบซ้ายเพื่อย้อนกลับ</span></div>
+<script>
+{
+const stage=document.getElementById('stage');
+const S=[...stage.children];
+const bar=document.getElementById('bar');
+S.forEach(()=>bar.appendChild(document.createElement('i')));
+let cur=-1;
+let rot=false;const hint=document.getElementById('hint');
+function fit(){const v=document.getElementById('view');const w=v.clientWidth,h=v.clientHeight;const r=h>w*1.1;if(r&&!rot){hint.classList.remove('show');void hint.offsetWidth;hint.classList.add('show');}rot=r;document.body.classList.toggle('rot',r);stage.style.transform=r?'rotate(90deg) scale('+Math.min(w/1080,h/1920)+')':'scale('+Math.min(w/1920,h/1080)+')';}
+addEventListener('resize',fit);fit();
+function frags(s){return [...s.querySelectorAll('.fragment')];}
+function show(i,dir){
+  if(i<0||i>=S.length||i===cur)return;
+  const prev=S[cur];
+  if(prev){prev.classList.remove('on','in-fade','in-push','in-back');prev.querySelectorAll('video').forEach(v=>v.pause());}
+  const tr=prev?(prev.dataset.transition||'fade'):'fade';
+  const s=S[i];
+  frags(s).forEach(f=>f.classList.toggle('visible',dir<0));
+  s.classList.add('on',dir<0?'in-back':(tr==='push'?'in-push':'in-fade'));
+  s.querySelectorAll('video').forEach(v=>{if(!v.src)v.src=v.dataset.src;v.currentTime=0;const p=v.play();if(p)p.catch(()=>{});});
+  [...bar.children].forEach((b,k)=>b.classList.toggle('on',k===i));
+  cur=i;try{history.replaceState(null,'','#s'+(i+1));}catch(e){}
+  const n=S[i+1];if(n)n.querySelectorAll('video').forEach(v=>{if(!v.src){v.src=v.dataset.src;v.preload='auto';}});
+}
+function next(){const f=frags(S[cur]).find(x=>!x.classList.contains('visible'));if(f){f.classList.add('visible');return;}show(cur+1,1);}
+function prev(){show(cur-1,-1);}
+let sx=null,sy=null;
+addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY;},{passive:true});
+addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;const x=sx,yy=sy;sx=null;
+  const a=rot?dy:dx,b=rot?dx:dy;if(Math.abs(a)>40&&Math.abs(a)>Math.abs(b)){a<0?next():prev();}else if(Math.abs(dx)<10&&Math.abs(dy)<10){(rot?yy<innerHeight/3:x<innerWidth/3)?prev():next();}e.preventDefault();});
+addEventListener('click',e=>{if(e.pointerType==='touch')return;(rot?e.clientY<innerHeight/3:e.clientX<innerWidth/3)?prev():next();});
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next();}else if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();prev();}});
+const m=/^#s(\d+)$/.exec(location.hash);show(m?Math.min(S.length,Math.max(1,+m[1]))-1:0,1);
+}
+</script>
+</body>
+</html>
